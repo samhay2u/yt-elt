@@ -1,3 +1,4 @@
 .env
 video_stats.json
 venv/
+__pycache__/
